@@ -1,0 +1,14 @@
+{
+    "id": "gantry",
+    "name": "Gantry",
+    "capabilities": ["dankbar-widget"],
+    "category": "utilities",
+    "repo": "https://github.com/jeffrto/Gantry",
+    "author": "jeffrto",
+    "description": "Monitor and manage Docker and Podman containers side by side, with compose projects",
+    "dependencies": ["docker or podman"],
+    "compositors": ["any"],
+    "distro": ["any"],
+    "screenshot": "https://raw.githubusercontent.com/jeffrto/Gantry/main/assets/screenshot.png",
+    "requires_dms": ">=2.2.0"
+}
